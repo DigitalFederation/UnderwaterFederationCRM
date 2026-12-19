@@ -12,9 +12,9 @@ Members, clubs, licences, certifications, events and payments, in one self-hoste
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-0B2F4F.svg)](LICENSE)
 [![Latest release](https://img.shields.io/github/v/release/DigitalFederation/UnderwaterFederationCRM?label=latest%20release&color=0E9AA7)](https://github.com/DigitalFederation/UnderwaterFederationCRM/releases/latest)
 [![Laravel 13](https://img.shields.io/badge/Laravel-13-0B2F4F.svg)](https://laravel.com)
-[![Docs](https://img.shields.io/badge/docs-read-0E9AA7.svg)](https://digitalfederation.github.io/UnderwaterFederationCRM/)
+[![Docs](https://img.shields.io/badge/docs-read-0E9AA7.svg)](https://digitalfederation.github.io/UnderwaterFederationCRM/documentation)
 
-[**Documentation**](https://digitalfederation.github.io/UnderwaterFederationCRM/) ·
+[**Website**](https://digitalfederation.github.io/UnderwaterFederationCRM/) · [**Documentation**](https://digitalfederation.github.io/UnderwaterFederationCRM/documentation) ·
 [**Getting started**](https://digitalfederation.github.io/UnderwaterFederationCRM/guides/getting-started) ·
 [**Releases**](https://github.com/DigitalFederation/UnderwaterFederationCRM/releases) ·
 [**Contributing**](.github/CONTRIBUTING.md)
@@ -157,7 +157,7 @@ guide covers the rest, including the scheduler (cron) and queue worker you need 
 
 ## Documentation
 
-📖 **[Read the documentation »](https://digitalfederation.github.io/UnderwaterFederationCRM/)**
+📖 **[Read the documentation »](https://digitalfederation.github.io/UnderwaterFederationCRM/documentation)**
 (also browsable in [`docs/`](docs/))
 
 | Start with                                                                                                                                                                                                            | For                                                                        |

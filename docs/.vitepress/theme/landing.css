@@ -1,0 +1,415 @@
+.site {
+    --navy: #0b2f4f;
+    --aqua: #40dce3;
+    background: white;
+    color: var(--navy);
+    line-height: 1.55;
+    color-scheme: light;
+}
+.wrap {
+    width: min(86%, 1280px);
+    margin: auto;
+}
+.skip {
+    position: absolute;
+    left: -100vw;
+}
+.skip:focus {
+    left: 0;
+    background: white;
+    z-index: 5;
+}
+header,
+nav,
+footer,
+.actions,
+.pill,
+.controls,
+.meter,
+.options,
+.label {
+    display: flex;
+    align-items: center;
+}
+header,
+footer {
+    height: 88px;
+    justify-content: space-between;
+    font-size: 15px;
+    font-weight: 600;
+    gap: 24px;
+}
+.logo {
+    width: 164px;
+}
+nav {
+    gap: clamp(22px, 3vw, 56px);
+}
+nav a:hover,
+footer a:hover,
+.link {
+    color: #077781;
+}
+.toggle {
+    display: none;
+}
+.pill {
+    border: 1px solid #ffffff95;
+    border-radius: 99px;
+    gap: 13px;
+    font-size: 15px;
+    font-weight: 650;
+    padding: 0 24px;
+    height: 53px;
+    transition:
+        background 0.2s,
+        color 0.2s;
+}
+.pill span,
+.controls button {
+    font-size: 21px;
+    font-weight: 400;
+}
+.github {
+    color: white;
+    background: var(--navy);
+    border: none;
+    height: 45px;
+    padding: 0 20px;
+    gap: 10px;
+}
+.github:hover {
+    background: #096976;
+}
+.sea {
+    position: relative;
+    background: #021938;
+    color: white;
+    isolation: isolate;
+    overflow: hidden;
+}
+.photo,
+.sea:after {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+.photo {
+    opacity: 0;
+    transition: opacity 0.55s;
+    object-position: 25% center;
+    left: 8%;
+    mask-image: linear-gradient(90deg, transparent, #000 20%);
+}
+.photo.active {
+    opacity: 1;
+}
+.sea:after {
+    content: '';
+    background:
+        linear-gradient(0deg, #00162f9c, transparent 28%),
+        linear-gradient(90deg, #021938 4%, #02193890 31%, transparent 62%);
+}
+.hero {
+    padding: clamp(78px, 7vw, 125px) 0 34px;
+}
+.label {
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-size: 12px;
+    line-height: 20px;
+    font-weight: 750;
+    color: #077781;
+    gap: 14px;
+}
+.label:before {
+    content: '';
+    width: 36px;
+    height: 3px;
+    background: #0e9aa7;
+}
+.copy .label {
+    color: white;
+}
+.copy .label:before {
+    display: none;
+}
+i {
+    width: 55px;
+    height: 15px;
+    transform: skew(-22deg);
+    margin-left: 3px;
+    background: linear-gradient(
+        to right,
+        #29c8f7 15%,
+        transparent 15% 21%,
+        #ffcb36 21% 36%,
+        transparent 36% 42%,
+        white 42% 57%,
+        transparent 57% 63%,
+        #41d99e 63% 78%,
+        transparent 78% 84%,
+        #ff605e 84%
+    );
+}
+h1,
+h2 {
+    font-weight: 750;
+    letter-spacing: -0.055em;
+    line-height: 1.04;
+}
+h1 {
+    font-size: clamp(62px, 6.6vw, 104px);
+    margin: 24px 0;
+}
+em {
+    font-style: normal;
+    color: var(--aqua);
+}
+p {
+    font-size: 18px;
+    color: #496175;
+    line-height: 1.65;
+    margin: 18px 0;
+}
+.copy p {
+    font-size: clamp(17px, 1.4vw, 21px);
+    color: #e4edf6;
+    width: min(42vw, 520px);
+    line-height: 1.55;
+}
+.actions {
+    gap: 16px;
+    margin-top: 34px;
+    flex-wrap: wrap;
+}
+.primary,
+.sea .pill:hover {
+    background: var(--aqua);
+    color: #032443;
+    border-color: transparent;
+}
+.sea .primary:hover {
+    background: white;
+}
+.controls {
+    gap: 12px;
+    margin-top: clamp(58px, 5vw, 100px);
+    font-size: 14px;
+    font-weight: 550;
+}
+.controls span {
+    margin-right: 10px;
+}
+.controls button {
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    border: 1px solid #ffffff90;
+}
+.controls button:hover {
+    background: #ffffff30;
+}
+.meter {
+    gap: 14px;
+    margin-right: auto;
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
+}
+.meter div {
+    width: 125px;
+    background: #ffffff50;
+}
+.meter b {
+    display: block;
+    background: var(--aqua);
+    height: 3px;
+    transition: width 0.3s;
+}
+.split,
+#contribute {
+    padding: clamp(64px, 7vw, 112px) 0;
+}
+.split {
+    display: grid;
+    grid-template-columns: 42% 53%;
+    gap: 5%;
+}
+h2 {
+    font-size: clamp(36px, 3.55vw, 56px);
+    line-height: 1.1;
+    margin: 18px 0 28px;
+}
+.options {
+    gap: 18px;
+    flex-wrap: wrap;
+    font-size: 15px;
+    font-weight: 650;
+}
+.options button {
+    border-bottom: 3px solid transparent;
+    padding: 8px 0;
+}
+.options button[aria-pressed='true'],
+.options button:hover {
+    color: #077781;
+    border-color: #0e9aa7;
+}
+.preview {
+    border: 1px solid #d5e5ee;
+    overflow: hidden;
+    border-radius: 14px;
+    box-shadow: 0 16px 54px #0b2f4f1c;
+    align-self: start;
+    cursor: zoom-in;
+}
+.preview img {
+    width: 100%;
+}
+.link {
+    font-weight: 650;
+}
+.link:hover {
+    text-decoration: underline;
+}
+#mission {
+    background: var(--navy);
+    color: white;
+}
+#mission p {
+    margin-top: 0;
+    color: #e3eff7;
+}
+#mission .label,
+#mission .link {
+    color: var(--aqua);
+}
+#contribute p {
+    max-width: 740px;
+}
+footer {
+    height: 120px;
+    border-top: 1px solid #dae7ef;
+}
+footer a:first-child {
+    margin-right: auto;
+}
+@media (max-width: 1020px) {
+    header {
+        height: 74px;
+        position: relative;
+        gap: 14px;
+    }
+    .logo {
+        width: 136px;
+    }
+    header .github {
+        margin-left: auto;
+    }
+    .toggle {
+        display: block;
+        font-size: 24px;
+        width: 34px;
+    }
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: white;
+        z-index: 2;
+        padding: 24px;
+        box-shadow: 0 15px 32px #0002;
+    }
+    nav.open {
+        display: flex;
+        flex-direction: column;
+    }
+    .split {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+    .photo {
+        object-position: 33% center;
+    }
+    .copy p {
+        width: 50vw;
+    }
+}
+@media (max-width: 720px) {
+    .wrap {
+        width: 89%;
+    }
+    header .github {
+        padding: 0 13px;
+        height: 39px;
+        font-size: 14px;
+    }
+    .hero {
+        padding: 0 0 24px;
+        display: flex;
+        flex-direction: column;
+    }
+    .photo {
+        height: 67vw;
+        left: 0;
+        object-position: 100% center;
+        mask-image: linear-gradient(#000 60%, transparent);
+    }
+    .sea:after {
+        display: none;
+    }
+    .controls {
+        order: -1;
+        margin: calc(67vw - 22px) 0 30px;
+        text-shadow: 0 1px 5px #012;
+    }
+    .meter div {
+        width: 52px;
+    }
+    .controls button {
+        background: #02193870;
+    }
+    h1 {
+        font-size: 13vw;
+        margin: 16px 0;
+    }
+    .copy p {
+        width: auto;
+        font-size: 16px;
+    }
+    .actions {
+        gap: 10px;
+        margin: 24px 0 16px;
+    }
+    .pill {
+        padding: 0 15px;
+        font-size: 14px;
+        gap: 7px;
+        height: 48px;
+    }
+    .options,
+    footer {
+        font-size: 14px;
+        gap: 12px;
+    }
+    p {
+        font-size: 16px;
+    }
+    .split,
+    #contribute {
+        padding: 48px 0;
+    }
+    footer {
+        flex-wrap: wrap;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+}
